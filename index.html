@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warnet Bale</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      background: url('https://images.unsplash.com/photo-1593642532871-8b12e02d091c?auto=format&fit=crop&w=1600&q=80') no-repeat center center fixed;
+      background-size: cover;
+      color: #f1f5f9;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .glass {
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #00ff99, #00b3ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="fixed w-full top-0 z-50 glass text-white">
+    <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-16">
+      <h1 class="text-2xl font-bold gradient-text"><i class="fas fa-desktop mr-2"></i>Warnet Bale</h1>
+      <div class="space-x-6 hidden md:flex">
+        <a href="#home" class="hover:text-green-400">Beranda</a>
+        <a href="#layanan" class="hover:text-green-400">Layanan</a>
+        <a href="#harga" class="hover:text-green-400">Harga</a>
+        <a href="#kontak" class="hover:text-green-400">Kontak</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+    <h1 class="text-6xl font-extrabold gradient-text mb-4">Selamat Datang di Warnet Bale</h1>
+    <p class="text-lg text-gray-200 max-w-2xl">Tempat nongkrong, main, dan nugas paling nyaman di kota kamu! Akses cepat, suasana cozy, dan harga bersahabat.</p>
+    <button class="mt-8 px-8 py-3 bg-gradient-to-r from-green-400 to-cyan-600 rounded-full text-white font-semibold hover:scale-105 transition">Mulai Sekarang</button>
+  </section>
+
+  <!-- Layanan -->
+  <section id="layanan" class="py-20 glass mt-12 text-center">
+    <h2 class="text-4xl font-bold mb-10 gradient-text">Layanan Kami</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="p-6 rounded-2xl bg-black/40 border border-white/10 hover:scale-105 transition">
+        <i class="fas fa-gamepad text-5xl text-green-400 mb-4"></i>
+        <h3 class="text-2xl font-bold mb-2">Gaming Arena</h3>
+        <p class="text-gray-300">PC gaming RTX dan monitor 240Hz untuk performa terbaik.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-black/40 border border-white/10 hover:scale-105 transition">
+        <i class="fas fa-wifi text-5xl text-green-400 mb-4"></i>
+        <h3 class="text-2xl font-bold mb-2">Internet Super Cepat</h3>
+        <p class="text-gray-300">Koneksi stabil hingga 1 Gbps untuk main, kerja, dan streaming.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-black/40 border border-white/10 hover:scale-105 transition">
+        <i class="fas fa-mug-hot text-5xl text-green-400 mb-4"></i>
+        <h3 class="text-2xl font-bold mb-2">Kafe Bale</h3>
+        <p class="text-gray-300">Nikmati kopi dan camilan sambil nugas atau main bareng teman.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Harga -->
+  <section id="harga" class="py-20 text-center">
+    <h2 class="text-4xl font-bold mb-10 gradient-text">Daftar Harga</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="glass p-6 rounded-2xl">
+        <h3 class="text-2xl font-bold mb-4">Paket Reguler</h3>
+        <p class="text-5xl font-extrabold text-green-400 mb-4">Rp6.000</p>
+        <p class="text-gray-300 mb-4">Per jam</p>
+        <button class="px-6 py-2 bg-gradient-to-r from-green-400 to-cyan-600 rounded-full font-semibold hover:scale-105 transition">Pesan</button>
+      </div>
+      <div class="glass p-6 rounded-2xl">
+        <h3 class="text-2xl font-bold mb-4">Paket Gaming</h3>
+        <p class="text-5xl font-extrabold text-green-400 mb-4">Rp12.000</p>
+        <p class="text-gray-300 mb-4">Per jam</p>
+        <button class="px-6 py-2 bg-gradient-to-r from-green-400 to-cyan-600 rounded-full font-semibold hover:scale-105 transition">Pesan</button>
+      </div>
+      <div class="glass p-6 rounded-2xl">
+        <h3 class="text-2xl font-bold mb-4">Paket Malam</h3>
+        <p class="text-5xl font-extrabold text-green-400 mb-4">Rp25.000</p>
+        <p class="text-gray-300 mb-4">6 jam</p>
+        <button class="px-6 py-2 bg-gradient-to-r from-green-400 to-cyan-600 rounded-full font-semibold hover:scale-105 transition">Pesan</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="py-20 glass text-center">
+    <h2 class="text-4xl font-bold mb-10 gradient-text">Hubungi Kami</h2>
+    <p class="text-gray-300 mb-6">📍 Jl. Kenanga No.45, Bandung | ☎️ 0813-9876-5432 | ✉️ warnetbale@email.com</p>
+    <div class="flex justify-center space-x-4">
+      <a href="#" class="text-green-400 text-2xl hover:text-white transition"><i class="fab fa-facebook"></i></a>
+      <a href="#" class="text-green-400 text-2xl hover:text-white transition"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="text-green-400 text-2xl hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center text-gray-400 bg-black/70">
+    <p>© 2025 Warnet Bale. Semua Hak Dilindungi.</p>
+  </footer>
+</body>
+</html>
